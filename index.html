@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirpur Smile & Care Dental | মিরপুর, ঢাকা</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+const v=n=>`var(--${n})`;
+tailwind.config={theme:{extend:{colors:{bg:v('bg'),card:v('card'),ink:v('ink'),mute:v('mute'),line:v('line'),brand:v('brand'),on:v('on'),soft:v('soft')},fontFamily:{sans:['"Hind Siliguri"','sans-serif'],head:['"Baloo Da 2"','"Hind Siliguri"','sans-serif']}}}}
+</script>
+<style>
+:root{color-scheme:light;--bg:#f6fbfb;--card:#fff;--ink:#0c2f38;--mute:#4c6b72;--line:#d3e7e7;--brand:#08737a;--on:#fff;--soft:#dcf3ef}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#081b20;--card:#0f272e;--ink:#e7f6f5;--mute:#9fbdc1;--line:#21434b;--brand:#4fd1c5;--on:#05262a;--soft:#12353a}}
+html{scroll-behavior:smooth}section{scroll-margin-top:5rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.btn{display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:600;text-align:center}
+.field{display:block;width:100%;margin-top:.25rem;border:1px solid var(--line);border-radius:.75rem;padding:.65rem .8rem;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:'Baloo Da 2','Hind Siliguri',sans-serif;font-weight:700}
+h2{font-size:1.9rem;margin-bottom:1.5rem}
+</style>
+</head>
+<body class="bg-bg text-ink font-sans leading-relaxed">
+
+<header class="sticky top-0 z-30 bg-card border-b border-line">
+  <nav class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-6 gap-y-2">
+    <a href="#top" class="font-head font-bold text-lg mr-auto">🦷 Mirpur Smile &amp; Care Dental</a>
+    <div class="order-last md:order-none w-full md:w-auto flex justify-center gap-6 text-mute font-medium">
+      <a href="#services" data-en="Services">সার্ভিস</a>
+      <a href="#doctors" data-en="Doctors">ডাক্তার</a>
+      <a href="#faq" data-en="FAQ">জিজ্ঞাসা</a>
+    </div>
+    <button id="lang" type="button" class="border border-line rounded-full px-3 py-1 font-semibold" aria-label="Switch language">EN</button>
+    <a href="#book" class="btn bg-brand text-on !py-2" data-en="Book Now">সিরিয়াল নিন</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="max-w-6xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-5 gap-10 items-center">
+  <div class="md:col-span-3">
+    <h1 class="text-4xl md:text-6xl leading-tight" data-en="Painless dental care and teeth whitening in Dhaka">ঢাকায় ব্যথামুক্ত দাঁতের চিকিৎসা ও টিথ হোয়াইটেনিং</h1>
+    <p class="mt-5 text-lg text-mute max-w-xl" data-en="Diagnosis with digital X-ray and carefully sterilized instruments, right here in Mirpur.">ডিজিটাল X-Ray দিয়ে রোগ নির্ণয় এবং যত্নসহকারে জীবাণুমুক্ত করা যন্ত্রপাতি, এখন মিরপুরেই।</p>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a href="#book" class="btn bg-brand text-on" data-en="Book on WhatsApp">WhatsApp সিরিয়াল</a>
+      <a href="#services" class="btn border border-brand text-brand" data-en="View services">সার্ভিস দেখুন</a>
+    </div>
+    <ul class="mt-7 flex flex-wrap gap-2 text-sm font-semibold">
+      <li class="bg-soft rounded-full px-4 py-2">✓ <span data-en="Autoclave sterilized">অটো-ক্লেভ স্টেরিলাইজড</span></li>
+      <li class="bg-soft rounded-full px-4 py-2">✓ <span data-en="Digital RVG X-Ray">ডিজিটাল RVG X-Ray</span></li>
+      <li class="bg-soft rounded-full px-4 py-2">✓ <span data-en="Experienced doctors">অভিজ্ঞ ডাক্তার</span></li>
+    </ul>
+  </div>
+  <div class="md:col-span-2 bg-soft rounded-t-full rounded-b-3xl p-10" aria-hidden="true">
+    <svg viewBox="0 0 200 200" class="w-full max-w-xs mx-auto" fill="none" stroke="var(--brand)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="var(--card)" d="M60 30c18-6 28 8 40 8s22-14 40-8c24 9 24 42 12 66-9 19-8 74-25 74-13 0-11-46-27-46s-14 46-27 46c-17 0-16-55-25-74C36 72 36 39 60 30z"/>
+      <path d="M70 75q30 28 60 0M170 30v24M158 42h24"/>
+    </svg>
+  </div>
+</section>
+
+<section id="services" class="max-w-6xl mx-auto px-4 py-12">
+  <h2 data-en="Services and estimated fees">সার্ভিস ও আনুমানিক খরচ</h2>
+  <div id="cards" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  <p class="mt-4 text-sm text-mute" data-en="The final fee depends on the examination and the treatment needed.">পরীক্ষা ও চিকিৎসার ধরন অনুযায়ী চূড়ান্ত খরচ নির্ধারিত হবে।</p>
+</section>
+
+<section id="doctors" class="max-w-6xl mx-auto px-4 py-12">
+  <h2 data-en="Doctors and chamber hours">ডাক্তার ও চেম্বারের সময়</h2>
+  <div class="grid md:grid-cols-2 gap-4">
+    <article class="bg-card border border-line rounded-2xl p-6">
+      <h3 class="text-xl" data-en="Dr. Sample Name 1">ডা. নমুনা নাম ১</h3>
+      <p class="text-mute" data-en="BDS (sample degree), General and cosmetic dentistry">BDS (নমুনা ডিগ্রি), জেনারেল ও কসমেটিক ডেন্টিস্ট্রি</p>
+      <p class="mt-4 font-semibold" data-en="Saturday to Thursday, 4 PM – 9 PM">শনি থেকে বৃহস্পতি, বিকাল ৪টা – রাত ৯টা</p>
+    </article>
+    <article class="bg-card border border-line rounded-2xl p-6">
+      <h3 class="text-xl" data-en="Dr. Sample Name 2">ডা. নমুনা নাম ২</h3>
+      <p class="text-mute" data-en="BDS (sample degree), Root canal and oral surgery">BDS (নমুনা ডিগ্রি), রুট ক্যানেল ও ওরাল সার্জারি</p>
+      <p class="mt-4 font-semibold" data-en="Saturday, Monday, Wednesday, 10 AM – 2 PM">শনি, সোম, বুধ, সকাল ১০টা – দুপুর ২টা</p>
+    </article>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="max-w-6xl mx-auto px-4 py-12">
+    <h2 data-en="Hygiene and comfort, before and after treatment">চিকিৎসার আগে ও পরে: পরিচ্ছন্নতা ও স্বস্তি</h2>
+    <div id="steps" class="grid md:grid-cols-3 gap-8"></div>
+  </div>
+</section>
+
+<section id="book" class="max-w-3xl mx-auto px-4 py-14">
+  <h2 data-en="Request an appointment on WhatsApp">WhatsApp-এ সিরিয়াল নিন</h2>
+  <form id="form" novalidate class="bg-card border border-line rounded-3xl p-6 grid sm:grid-cols-2 gap-4 font-medium">
+    <label><span data-en="Patient name">রোগীর নাম</span><input id="name" class="field" autocomplete="name" required></label>
+    <label><span data-en="Mobile number">মোবাইল নম্বর</span><input id="phone" class="field" type="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required></label>
+    <label class="sm:col-span-2"><span data-en="Service">সার্ভিস</span><select id="service" class="field"></select></label>
+    <label><span data-en="Preferred date">পছন্দের তারিখ</span><input id="date" class="field" type="date" required></label>
+    <label><span data-en="Time slot">সময়</span><select id="slot" class="field">
+      <option data-en="Morning">সকাল</option><option data-en="Evening" selected>বিকাল/সন্ধ্যা</option><option data-en="Night">রাত</option>
+    </select></label>
+    <p id="msg" class="sm:col-span-2 font-semibold" role="alert"></p>
+    <button class="btn bg-brand text-on sm:col-span-2" data-en="Send booking on WhatsApp">WhatsApp-এ সিরিয়াল পাঠান</button>
+    <p class="sm:col-span-2 text-sm text-mute" data-en="Your serial is confirmed only after the clinic replies.">ক্লিনিক থেকে উত্তর পাওয়ার পর আপনার সিরিয়াল নিশ্চিত হবে।</p>
+  </form>
+</section>
+
+<section id="faq" class="max-w-3xl mx-auto px-4 pb-16">
+  <h2 data-en="Common questions">সাধারণ জিজ্ঞাসা</h2>
+  <div id="faqs" class="divide-y divide-line border-y border-line"></div>
+</section>
+</main>
+
+<footer class="bg-card border-t border-line px-4 pt-8 pb-24 text-center">
+  <p class="font-head font-bold text-lg">Mirpur Smile &amp; Care Dental</p>
+  <p class="text-mute" data-en="Mirpur-1, Dhaka (full address to be added)">মিরপুর-১, ঢাকা (পূর্ণ ঠিকানা যোগ হবে)</p>
+  <p class="mt-3 text-sm text-mute">Demo preview for client presentation</p>
+</footer>
+
+<a href="https://wa.me/8801700000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed right-4 bottom-4 z-40 w-14 h-14 rounded-full grid place-items-center shadow-lg" style="background:#25d366">
+  <svg viewBox="0 0 24 24" class="w-8 h-8" fill="none" stroke="#063d1d" stroke-width="2" stroke-linejoin="round"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.500z"/><path d="M8.500 8c0 4 3.500 7.500 7.500 7.500l1-1.800-2.500-1.200-1 1.200c-1.500-.6-2.600-1.700-3.200-3.200l1.200-1L10.300 7z"/></svg>
+</a>
+
+<script>
+const $=id=>document.getElementById(id);
+let lang='bn';
+const t=(bn,en)=>lang==='bn'?bn:en;
+const span=(bn,en)=>`<span data-en="${en}">${bn}</span>`;
+
+const services=[
+ ['স্কেলিং ও পলিশিং','Scaling & Polishing','৳১,০০০ – ৳১,৫০০','৳1,000 – ৳1,500','দাঁতের পাথর ও দাগ পরিষ্কার','Removes tartar and surface stains'],
+ ['দাঁত সাদা করা','Teeth Whitening','৳৪,৫০০ – ৳৭,০০০','৳4,500 – ৳7,000','হাসিকে আরও উজ্জ্বল করতে','For a brighter smile'],
+ ['রুট ক্যানেল ট্রিটমেন্ট','Root Canal Treatment','৳৪,০০০ – ৳৮,০০০','৳4,000 – ৳8,000','সংক্রমিত দাঁত রক্ষা করতে','Saves an infected tooth'],
+ ['ফিলিং ও ক্যাপ','Filling & Cap','৳১,৫০০ – ৳৬,০০০','৳1,500 – ৳6,000','ক্ষয় বা ভাঙা দাঁত মেরামত','Repairs decayed or broken teeth'],
+ ['আক্কেল দাঁত তোলা','Wisdom Tooth Extraction','৳১,৫০০ – ৳৩,৫০০','৳1,500 – ৳3,500','অবশ করে দাঁত তোলা','Removal under local anesthesia'],
+ ['ডিজিটাল X-Ray চেকআপ','Digital X-Ray Checkup','৳৫০০','৳500','দ্রুত ও স্পষ্ট ছবি','Quick, clear imaging']];
+$('cards').innerHTML=services.map(s=>`<article class="bg-card border border-line rounded-2xl p-5"><h3 class="text-xl">${span(s[0],s[1])}</h3><p class="text-mute">${span(s[4],s[5])}</p><p class="mt-4 font-head font-bold text-2xl text-brand">${span(s[2],s[3])}</p></article>`).join('');
+$('service').innerHTML=services.map(s=>`<option data-en="${s[1]}">${s[0]}</option>`).join('');
+
+const steps=[
+ ['M5 4h14v16H5zM5 9h14M9 14a3 3 0 1 0 6 0 3 3 0 1 0-6 0','চিকিৎসার আগে: স্টেরিলাইজেশন','Before: sterilization','যন্ত্রপাতি পরিষ্কার করে অটোক্লেভে উচ্চ তাপ ও চাপে জীবাণুমুক্ত করা হয়।','Instruments are cleaned, then sterilized under heat and pressure in an autoclave.'],
+ ['M12 21s-8-5-8-11a4.500 4.500 0 0 1 8-3 4.500 4.500 0 0 1 8 3c0 6-8 11-8 11z','চিকিৎসার সময়: স্বস্তি','During: comfort','প্রতিটি ধাপ আগে বুঝিয়ে বলা হয় এবং প্রয়োজনে জায়গাটি অবশ করা হয়।','Each step is explained first, and the area is numbed when needed.'],
+ ['M4 12l5 5L20 6','চিকিৎসার পরে: যত্ন','After: aftercare','কী খাবেন, কী এড়াবেন এবং কবে আবার আসবেন তা জানিয়ে দেওয়া হয়।','You are told what to eat, what to avoid and when to return.']];
+$('steps').innerHTML=steps.map(s=>`<div><svg viewBox="0 0 24 24" class="w-12 h-12 text-brand mb-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${s[0]}"/></svg><h3 class="text-xl">${span(s[1],s[2])}</h3><p class="text-mute">${span(s[3],s[4])}</p></div>`).join('');
+
+const faqs=[
+ ['ফি কত?','What are the fees?','উপরের তালিকায় আনুমানিক খরচ দেওয়া আছে। দাঁত পরীক্ষার পর চূড়ান্ত খরচ জানানো হয়।','Estimated ranges are listed above. The final cost is given after an examination.'],
+ ['চিকিৎসায় কি ব্যথা লাগবে?','Will it hurt?','প্রয়োজনে লোকাল অ্যানেস্থেসিয়া দেওয়া হয়, তাই ব্যথা খুব কম হয়। অস্বস্তি হলে সাথে সাথে ডাক্তারকে জানান।','Local anesthesia is used when needed to keep pain to a minimum. Tell the doctor if you feel discomfort.'],
+ ['সিরিয়াল বাতিল করা যাবে?','Can I cancel?','যাবে। সম্ভব হলে অন্তত ৩ ঘণ্টা আগে WhatsApp-এ জানান।','Yes. Please message us on WhatsApp at least 3 hours ahead if possible.'],
+ ['X-Ray রিপোর্ট কখন পাব?','When will I get my report?','ডিজিটাল X-Ray সাধারণত কয়েক মিনিটেই দেখা যায়। চাইলে WhatsApp-এ কপি নিতে পারবেন।','Digital X-rays are usually viewable within minutes. You can ask for a copy on WhatsApp.'],
+ ['পার্কিং আছে?','Is parking available?','সীমিত পার্কিং সুবিধা আছে। আসার আগে ফোনে জেনে নিন।','Parking is limited. Please check with us before you come.']];
+$('faqs').innerHTML=faqs.map(f=>`<details class="py-4"><summary class="cursor-pointer font-semibold text-lg">${span(f[0],f[1])}</summary><p class="mt-2 text-mute">${span(f[2],f[3])}</p></details>`).join('');
+
+const nodes=document.querySelectorAll('[data-en]');
+nodes.forEach(n=>n.dataset.bn=n.textContent);
+$('lang').onclick=()=>{
+  lang=t('en','bn');
+  document.documentElement.lang=lang;
+  nodes.forEach(n=>n.textContent=n.dataset[lang]);
+  $('lang').textContent=t('EN','বাংলা');
+  $('msg').textContent='';
+};
+
+const now=new Date();
+$('date').min=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+
+$('form').onsubmit=e=>{
+  e.preventDefault();
+  const name=$('name').value.trim(), date=$('date').value;
+  const phone=$('phone').value.replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/[\s-]/g,'');
+  const fail=(bn,en)=>$('msg').textContent=t(bn,en);
+  if(!name) return fail('রোগীর নাম লিখুন।','Enter the patient’s name.');
+  if(!/^(\+?88)?01[3-9]\d{8}$/.test(phone)) return fail('সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন (যেমন 017XXXXXXXX)।','Enter a valid 11-digit mobile number (e.g. 017XXXXXXXX).');
+  if(!date||date<$('date').min) return fail('আজ বা পরের কোনো তারিখ বেছে নিন।','Choose today or a later date.');
+  if(new Date(date+'T12:00').getDay()===5) return fail('শুক্রবার চেম্বার বন্ধ। অন্য দিন বেছে নিন।','We are closed on Fridays. Choose another day.');
+  const text=[
+    '*Mirpur Smile & Care Dental*',
+    t('নতুন সিরিয়ালের অনুরোধ','New booking request'),'',
+    `${t('নাম','Name')}: ${name}`,
+    `${t('মোবাইল','Mobile')}: ${phone}`,
+    `${t('সার্ভিস','Service')}: ${$('service').value}`,
+    `${t('তারিখ','Date')}: ${date.split('-').reverse().join('/')}`,
+    `${t('সময়','Time')}: ${$('slot').value}`
+  ].join('\n');
+  const url='https://wa.me/8801700000000?text='+encodeURIComponent(text);
+  $('msg').innerHTML=`<a class="underline text-brand" target="_blank" rel="noopener" href="${url}">${t('WhatsApp না খুললে এখানে চাপুন','If WhatsApp did not open, tap here')}</a>`;
+  window.open(url,'_blank','noopener');
+};
+</script>
+</body>
+</html>
